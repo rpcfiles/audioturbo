@@ -1,0 +1,15 @@
+# Build directories and outputs
+/build/
+/bin/
+/lib/
+*.exe
+
+# Qt Creator & CMake temporary files
+.qtcreator/
+.qtc_clangd/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+Testing/
